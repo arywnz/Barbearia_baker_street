@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baker Street – A melhor barbearia de Fortaleza</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS Customizado -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Botão de WhatsApp Flutuante -->
+    <a href="javascript:void(0);" class="whatsapp-float open-booking-modal" aria-label="Agendar via WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span>Agendar Horário</span>
+    </a>
+
+    <!-- Top Bar Info -->
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <div class="info-items">
+                <span><i class="fas fa-map-marker-alt"></i> Fortaleza/Ceará</span>
+                <span><i class="fas fa-phone-alt"></i> Guararapes: (85) 98510-5505 | Lago Jacarey: (85) 99406-8161</span>
+            </div>
+            <div class="social-links">
+                <a href="https://www.facebook.com/p/Baker-Street-Barbearia-61557967416448/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/bakerstreetbarbearia/?hl=pt" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Header -->
+    <header class="header">
+        <div class="container header-content">
+            <div class="logo">
+                <a href="#"><img src="assets/images/logo.png" alt="Baker Street Logo"></a>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#" class="active">INÍCIO</a></li>
+                    <li><a href="#sobre">SOBRE</a></li>
+                    <li><a href="#onde-estamos">ONDE NOS ENCONTRAR</a></li>
+                </ul>
+            </nav>
+            <div class="header-cta">
+                <a href="javascript:void(0);" class="btn btn-primary open-booking-modal">AGENDAR HORÁRIO</a>
+            </div>
+            <button class="menu-toggle" aria-label="Menu Hamburguer">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Menu Overlay -->
+    <div class="mobile-menu">
+        <button class="close-menu" aria-label="Fechar Menu"><i class="fas fa-times"></i></button>
+        <ul>
+            <li><a href="#" class="mobile-link">INÍCIO</a></li>
+            <li><a href="#sobre" class="mobile-link">SOBRE</a></li>
+            <li><a href="#onde-estamos" class="mobile-link">ONDE NOS ENCONTRAR</a></li>
+            <li><a href="javascript:void(0);" class="btn btn-primary mobile-cta open-booking-modal">AGENDAR HORÁRIO</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">O estilo que você merece pertinho de você</h1>
+                <p class="hero-subtitle">Venha nos visitar e conhecer os nossos produtos e serviços exclusivos para cavalheiros.</p>
+                <div class="hero-cta-group">
+                    <a href="javascript:void(0);" class="btn btn-accent btn-large open-booking-modal">QUERO AGENDAR UM HORÁRIO</a>
+                    <span class="hero-alert"><i class="far fa-clock"></i> Corre para agendar seu corte/barba agora mesmo, restam poucos horários!</span>
+                </div>
+            </div>
+            <div class="hero-media">
+                <div class="video-wrapper">
+                    <video class="video-player" src="assets/videos/presentation.mp4" controls preload="metadata" poster="assets/images/video_poster.jpg" playsinline></video>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">SERVIÇOS DE ALTO PADRÃO</span>
+                <h2 class="section-title">O que fazemos de melhor</h2>
+                <div class="gold-divider"></div>
+            </div>
+            <div class="services-grid">
+                <!-- Card 1 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-scissors"></i>
+                    </div>
+                    <h3 class="service-title">Corte</h3>
+                    <p class="service-desc">Nossa barbearia fará de seu corte de cabelo uma experiência agradável e única, com uma equipe altamente capacitada pronta para qualquer desafio.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <img src="assets/images/mustache_icon.png" alt="Ícone Barba" class="beard-icon">
+                    </div>
+                    <h3 class="service-title">Barba</h3>
+                    <p class="service-desc">Queremos fazer parte da sua rotina de cuidados. Nossos barbeiros usam toalha quente e técnicas de barbear clássico para garantir sua pele macia e alinhada.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3 class="service-title">Dia do Noivo</h3>
+                    <p class="service-desc">Sabemos que o seu casamento é um dia inesquecível. Por isso, criamos o Dia do Noivo: um atendimento totalmente personalizado e reservado para você relaxar e se preparar.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre" class="about">
+        <div class="container about-container">
+            <div class="about-text">
+                <span class="section-tag">NOSSA HISTÓRIA</span>
+                <h2 class="section-title">Saiba mais sobre a Baker Street</h2>
+                <div class="mustache-divider">
+                    <img src="assets/images/mustache_icon.png" alt="Bigode Separador">
+                </div>
+                <p class="about-paragraph highlight-text">
+                    A Baker Street tem uma longa história de combinação de técnicas clássicas com uma abordagem inovadora. Somos reconhecidos por nosso estilo único e atendimento inigualável.
+                </p>
+                <p class="about-paragraph">
+                    Fundada no dia 6 de dezembro de 2017 pelo barbeiro Mario Sergio, a barbearia nasceu da paixão pelo ofício. Com o tempo, o desejo de evoluir e inovar nos levou a expandir e buscar um espaço que unisse modernidade, vintage e inovação. Nossa missão é clara: oferecer a você o melhor corte e a melhor barba da cidade!
+                </p>
+            </div>
+            
+            <!-- Carrossel de Imagens Premium -->
+            <div class="about-gallery">
+                <div class="carousel-container">
+                    <div class="carousel-track">
+                        <div class="carousel-slide"><img src="assets/images/WhatsApp-Image-2021-10-04-at-21.44.23.jpeg" alt="Baker Street Interna 1"></div>
+                        <div class="carousel-slide"><img src="assets/images/WhatsApp-Image-2021-10-04-at-21.44.24-1.jpeg" alt="Baker Street Interna 2"></div>
+                        <div class="carousel-slide"><img src="assets/images/WhatsApp-Image-2021-10-04-at-21.44.25-2.jpeg" alt="Baker Street Interna 3"></div>
+                        <div class="carousel-slide"><img src="assets/images/WhatsApp-Image-2021-10-05-at-12.01.11-2.jpeg" alt="Baker Street Interna 4"></div>
+                        <div class="carousel-slide"><img src="assets/images/WhatsApp-Image-2021-10-05-at-12.01.13-1.jpeg" alt="Baker Street Interna 5"></div>
+                    </div>
+                    <button class="carousel-btn prev-btn" aria-label="Imagem Anterior"><i class="fas fa-chevron-left"></i></button>
+                    <button class="carousel-btn next-btn" aria-label="Próxima Imagem"><i class="fas fa-chevron-right"></i></button>
+                    <div class="carousel-dots"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mid CTA Section -->
+    <section class="mid-cta">
+        <div class="container mid-cta-content">
+            <h2 class="cta-title">Agende agora mesmo o seu horário</h2>
+            <p class="cta-text">Garanta seu visual impecável em poucos passos e no melhor horário para sua rotina.</p>
+            <a href="javascript:void(0);" class="btn btn-accent btn-large glow-btn open-booking-modal">QUERO AGENDAR UM HORÁRIO</a>
+        </div>
+    </section>
+
+    <!-- Locations Section -->
+    <section id="onde-estamos" class="locations">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-map-marker-alt"></i> LOCALIZAÇÃO</span>
+                <h2 class="section-title">Onde estamos?</h2>
+                <div class="gold-divider"></div>
+            </div>
+            
+            <div class="locations-grid">
+                <!-- Unit 1 -->
+                <div class="unit-card">
+                    <div class="map-frame">
+                        <iframe loading="lazy"
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3981.1895788939626!2d-38.487042085241014!3d-3.7689165972583597!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7c74f5d6f466b0b%3A0xe54b9d5c5f87b8d!2sAv.%20Rogaciano%20Leite%2C%20401%20-%20Patriolino%20Ribeiro%2C%20Fortaleza%20-%20CE%2C%2060810-780!5e0!3m2!1spt-BR!2sbr!4v1655000000000!5m2!1spt-BR!2sbr"
+                                title="Unidade Guararapes"
+                                aria-label="Unidade Guararapes"></iframe>
+                    </div>
+                    <div class="unit-info">
+                        <h3 class="unit-name">Unidade Guararapes</h3>
+                        <p class="unit-address"><i class="fas fa-map-pin"></i> Av. Rogaciano Leite, 401 – Guararapes, Fortaleza - CE</p>
+                        <p class="unit-address" style="margin-top: 8px;"><i class="fab fa-whatsapp" style="color: #25d366;"></i> WhatsApp: (85) 98510-5505</p>
+                        <a href="https://wa.me/5585985105505" target="_blank" class="btn btn-whatsapp" style="margin-top: 15px; width: 100%; padding: 12px 15px; font-size: 0.85rem; background-color: #25d366; border-color: #25d366; color: #fff; display: inline-flex; gap: 8px; justify-content: center; align-items: center;"><i class="fab fa-whatsapp"></i> AGENDAR GUARARAPES</a>
+                    </div>
+                </div>
+
+                <!-- Unit 2 -->
+                <div class="unit-card">
+                    <div class="map-frame">
+                        <iframe loading="lazy"
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3981.011818299839!2d-38.4832044852408!3d-3.8052194972320473!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7c74f51e04db48f%3A0x89ee9e0e37b2d56a!2sAv.%20Viena%20Weyne%2C%20804%20-%20Cambeba%2C%20Fortaleza%20-%20CE%2C%2060822-180!5e0!3m2!1spt-BR!2sbr!4v1655000000000!5m2!1spt-BR!2sbr"
+                                title="Unidade Lago Jacarey"
+                                aria-label="Unidade Lago Jacarey"></iframe>
+                    </div>
+                    <div class="unit-info">
+                        <h3 class="unit-name">Unidade Lago Jacarey</h3>
+                        <p class="unit-address"><i class="fas fa-map-pin"></i> Av. Viena Weyne, 804 – Cambeba (Lago Jacarey), Fortaleza - CE</p>
+                        <p class="unit-address" style="margin-top: 8px;"><i class="fab fa-whatsapp" style="color: #25d366;"></i> WhatsApp: (85) 99406-8161</p>
+                        <a href="https://wa.me/5585994068161" target="_blank" class="btn btn-whatsapp" style="margin-top: 15px; width: 100%; padding: 12px 15px; font-size: 0.85rem; background-color: #25d366; border-color: #25d366; color: #fff; display: inline-flex; gap: 8px; justify-content: center; align-items: center;"><i class="fab fa-whatsapp"></i> AGENDAR LAGO JACAREY</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram Feed Gallery Section -->
+    <section class="instagram-section">
+        <div class="container">
+            <div class="instagram-header">
+                <i class="fab fa-instagram"></i>
+                <h2><a href="https://www.instagram.com/bakerstreetbarbearia/" target="_blank">Siga nosso Instagram</a></h2>
+                <p>Acompanhe nosso trabalho do dia a dia e novidades</p>
+            </div>
+            
+            <!-- Instagram Gallery simulation -->
+            <div class="instagram-gallery">
+                <div class="instagram-item"><img src="assets/images/WhatsApp-Image-2021-10-04-at-21.44.23.jpeg" alt="Feed Post 1"><div class="overlay"><i class="fab fa-instagram"></i></div></div>
+                <div class="instagram-item"><img src="assets/images/WhatsApp-Image-2021-10-04-at-21.44.24-1.jpeg" alt="Feed Post 2"><div class="overlay"><i class="fab fa-instagram"></i></div></div>
+                <div class="instagram-item"><img src="assets/images/WhatsApp-Image-2021-10-04-at-21.44.24-2.jpeg" alt="Feed Post 3"><div class="overlay"><i class="fab fa-instagram"></i></div></div>
+                <div class="instagram-item"><img src="assets/images/WhatsApp-Image-2021-10-05-at-12.01.11-1.jpeg" alt="Feed Post 4"><div class="overlay"><i class="fab fa-instagram"></i></div></div>
+                <div class="instagram-item"><img src="assets/images/WhatsApp-Image-2021-10-05-at-12.01.11-2.jpeg" alt="Feed Post 5"><div class="overlay"><i class="fab fa-instagram"></i></div></div>
+            </div>
+            <div class="instagram-footer">
+                <a href="https://www.instagram.com/bakerstreetbarbearia/" target="_blank" class="btn btn-outline"><i class="fab fa-instagram"></i> Seguir no Instagram</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <img src="assets/images/logo_footer.png" alt="Baker Street Logo Footer">
+            </div>
+            <div class="footer-copyright">
+                <p>&copy; 2021 - Barbearia Baker Street | Todos os direitos reservados</p>
+            </div>
+            <div class="footer-links">
+                <a href="#">TERMOS DE USO</a>
+                <span>|</span>
+                <a href="#">POLÍTICA DE PRIVACIDADE</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal de Agendamento (Escolha de Unidade) -->
+    <div class="booking-modal-overlay">
+        <div class="booking-modal-content">
+            <button class="booking-modal-close" aria-label="Fechar Modal">&times;</button>
+            <div class="booking-modal-header">
+                <i class="fab fa-whatsapp"></i>
+                <h3>Agendar via WhatsApp</h3>
+                <p>Selecione a unidade mais próxima de você:</p>
+            </div>
+            <div class="booking-modal-options">
+                <a href="https://wa.me/5585985105505" target="_blank" class="booking-option-card">
+                    <div class="option-icon"><i class="fas fa-store"></i></div>
+                    <div class="option-details">
+                        <h4>Unidade Guararapes</h4>
+                        <p>Av. Rogaciano Leite, 401</p>
+                        <span>Chamar no WhatsApp <i class="fas fa-external-link-alt"></i></span>
+                    </div>
+                </a>
+                <a href="https://wa.me/5585994068161" target="_blank" class="booking-option-card">
+                    <div class="option-icon"><i class="fas fa-store"></i></div>
+                    <div class="option-details">
+                        <h4>Unidade Lago Jacarey</h4>
+                        <p>Av. Viena Weyne, 804</p>
+                        <span>Chamar no WhatsApp <i class="fas fa-external-link-alt"></i></span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Javascript Customizado -->
+    <script src="script.js"></script>
+</body>
+</html>
